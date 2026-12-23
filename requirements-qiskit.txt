@@ -1,0 +1,4 @@
+-r requirements.txt
+qiskit>=1.4,<3
+qiskit-aer>=0.15,<1
+qiskit-ibm-runtime>=0.35,<0.51
